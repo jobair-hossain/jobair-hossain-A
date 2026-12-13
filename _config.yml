@@ -17,6 +17,14 @@ author:
   bio              : "Tenure-Track Assistant Professor in Computer Science & Engineering at the University of Central Arkansas. Research areas include quantum machine learning, health informatics, cybersecurity, and software engineering."
   location         : "Conway, Arkansas, USA"
   employer         : "University of Central Arkansas"
+  cv               : "/files/Md-Jobair-Hossain-Faruk-CV.pdf"   # the CV link in the left sidebar; replace the PDF to update it
+  labs:                                                        # lab links in the left sidebar
+    - name         : "Q-SHIELD Lab"
+      url          : "https://jobair-hossain.github.io/Q-Shield-Lab/"
+      icon         : "fas fa-shield-halved"
+    - name         : "Quantum-AI Innovators Lab"
+      url          : "https://jobair-hossain.github.io/QAI-Innovators-Lab/"
+      icon         : "fas fa-atom"
   uri              :
   email            : "mhossainfaruk@uca.edu"
 
@@ -115,7 +123,7 @@ staticman:
         format           : "iso8601"
 
 atom_feed:
-  hide                   : false
+  hide                   : true
   path                   :
 
 # SEO Related

@@ -36,6 +36,12 @@
       {% if author.email %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
       {% endif %}
+      {% if author.cv %}
+        <li><a href="{{ author.cv | prepend: base_path }}" target="_blank" rel="noopener"><i class="fas fa-fw fa-file-pdf icon-pad-right" aria-hidden="true"></i>Curriculum Vitae (CV)</a></li>
+      {% endif %}
+      {% for lab in author.labs %}
+        <li><a href="{{ lab.url }}" target="_blank" rel="noopener"><i class="{{ lab.icon | default: 'fas fa-flask' }} fa-fw icon-pad-right" aria-hidden="true"></i>{{ lab.name }}</a></li>
+      {% endfor %}
 
       <!-- Font Awesome and Academicons icons / Academic websites -->
       {% if author.academia %}
