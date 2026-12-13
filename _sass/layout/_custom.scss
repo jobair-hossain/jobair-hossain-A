@@ -8,13 +8,13 @@
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
-  padding: 0 3px;
-  border-radius: 4px;
-  transition: background-color 0.2s, color 0.2s;
+  border-radius: 3px;
+  transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
 
   &:hover,
   &:focus {
     background-color: var(--global-base-color);
+    box-shadow: 0 0 0 3px var(--global-base-color);
     color: #fff !important;
     text-decoration-color: transparent;
   }
