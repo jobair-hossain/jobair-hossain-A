@@ -11,6 +11,18 @@ Selected media coverage and highlights from academic, research, and professional
 
 ## Media Coverage
 
+- **Trusted CI, the NSF Cybersecurity Center of Excellence**, 2026  
+  *Recipients of the 2026/27 Trusted CI Fellowship*  
+  [View Article](https://www.trustedci.org/2026-fellows)
+
+- **NATO Veterans Initiative (NAVI)**, 2026  
+  *Research Fellow, NAVI Research Institute*  
+  [View Profile](https://nato-veterans.org/author/jobair-hossain-faruk/)
+
+- **University of Arkansas at Little Rock**, 2026  
+  *UA Little Rock-Led Quantum Computing Initiative Secures NSF Funding*  
+  [View Article](https://ualr.edu/news/2026/06/24/ua-little-rock-led-quantum-computing-initiative-secures-nsf-funding/)
+
 - **New York Institute of Technology**, 2025  
   *Edward Guiliano Global Fellows: Spreading Care Around the World*  
   [View Article](https://www.nyit.edu/news/articles/guiliano-global-fellows-spreading-care-around-the-world/)

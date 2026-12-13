@@ -54,7 +54,7 @@ Any updates pushed to the repository will be reflected on the live site.
 - Email: mhossainfaruk@uca.edu  
 - Google Scholar: https://scholar.google.com/citations?user=tN6WOm4AAAAJ
 - GitHub: https://github.com/jobair-hossain  
-- LinkedIn: https://www.linkedin.com/in/jobair16/
+- LinkedIn: https://www.linkedin.com/in/drjobair/
 
 ---
 
