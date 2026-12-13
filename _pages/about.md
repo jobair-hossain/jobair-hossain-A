@@ -9,10 +9,6 @@ I am a Tenure-Track Assistant Professor in the Department of Computer Science an
 
 My research lies at the intersection of Artificial Intelligence (AI) and Quantum Machine Learning (QML), with applications to Cybersecurity and Health Informatics. In cybersecurity, I investigate adversarial and trustworthy AI, malware and software supply-chain security, privacy-preserving authentication, and vulnerabilities in generative and agentic AI systems. In health informatics, I focus on computational oncology, multimodal clinical intelligence, and evidence-grounded clinical reasoning and decision support. Building on my academic background in Software Engineering, I also investigate and apply software engineering principles to improve the requirements, design, testing, development, reproducibility, and management of my quantum-AI research projects.
 
-## Educational Background
-
-I earned my **Ph.D. in Computer Science** from **New York Institute of Technology**, my **M.S. in Software Engineering** from **Kennesaw State University**, and my **B.Sc. in Software Engineering** from **Sultan Idris Education University, Malaysia**. My academic training has provided a strong interdisciplinary foundation across software engineering, machine learning, cybersecurity, and health informatics.
-
 ## Teaching Interests
 
 My teaching interests include courses in **software engineering**, **cybersecurity**, and emerging areas such as **quantum machine learning** and **artificial intelligence**. I value a teaching approach that connects theory with practice, enabling students to move from requirements and design to implementation, testing, and evaluation while developing strong technical communication and problem-solving skills.
