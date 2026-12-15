@@ -6,8 +6,8 @@ title_separator          : "-"
 name                     : &name "Md Jobair Hossain Faruk, Ph.D."
 description              : &description "Academic website of Dr. Jobair Hossain, Tenure-Track Assistant Professor in the Department of Computer Science & Engineering at the University of Central Arkansas."
 url                      : "https://jobair-hossain.github.io"
-baseurl                  : ""
-repository               : "jobair-hossain/jobair-hossain.github.io"
+baseurl                  : "/jobair-hossain-A"
+repository               : "jobair-hossain/jobair-hossain-A"
 
 # Site Author
 author:

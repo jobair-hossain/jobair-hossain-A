@@ -56,7 +56,7 @@ Selected moments from conferences, invited talks, academic events, workshops, re
 
 <div class="media-grid">
   <div class="media-card">
-    <img src="/images/media/conference1.jpg" alt="Conference activity" />
+    <img src="{{ site.baseurl }}/images/media/conference1.jpg" alt="Conference activity" />
     <div class="media-caption">
       <strong>Conference Presentation</strong><br />
       Presented research at an academic conference. Update this caption with the conference name, location, and year.
@@ -64,7 +64,7 @@ Selected moments from conferences, invited talks, academic events, workshops, re
   </div>
 
   <div class="media-card">
-    <img src="/images/media/conference2.jpg" alt="Research event" />
+    <img src="{{ site.baseurl }}/images/media/conference2.jpg" alt="Research event" />
     <div class="media-caption">
       <strong>Research Showcase</strong><br />
       Participated in a research showcase or symposium. Replace with your event details and context.
@@ -72,7 +72,7 @@ Selected moments from conferences, invited talks, academic events, workshops, re
   </div>
 
   <div class="media-card">
-    <img src="/images/media/conference3.jpg" alt="Invited talk" />
+    <img src="{{ site.baseurl }}/images/media/conference3.jpg" alt="Invited talk" />
     <div class="media-caption">
       <strong>Invited Talk</strong><br />
       Delivered an invited talk or keynote presentation. Replace with title, venue, and year.
@@ -80,7 +80,7 @@ Selected moments from conferences, invited talks, academic events, workshops, re
   </div>
 
   <div class="media-card">
-    <img src="/images/media/conference4.jpg" alt="Workshop activity" />
+    <img src="{{ site.baseurl }}/images/media/conference4.jpg" alt="Workshop activity" />
     <div class="media-caption">
       <strong>Workshop or Seminar</strong><br />
       Add a short note about the workshop, seminar, or outreach event shown in the image.
@@ -88,7 +88,7 @@ Selected moments from conferences, invited talks, academic events, workshops, re
   </div>
 
   <div class="media-card">
-    <img src="/images/media/conference5.jpg" alt="Award or recognition" />
+    <img src="{{ site.baseurl }}/images/media/conference5.jpg" alt="Award or recognition" />
     <div class="media-caption">
       <strong>Award or Recognition</strong><br />
       Include a brief caption describing the award, institution, and year.
@@ -96,7 +96,7 @@ Selected moments from conferences, invited talks, academic events, workshops, re
   </div>
 
   <div class="media-card">
-    <img src="/images/media/conference6.jpg" alt="Professional activity" />
+    <img src="{{ site.baseurl }}/images/media/conference6.jpg" alt="Professional activity" />
     <div class="media-caption">
       <strong>Professional Activity</strong><br />
       Use this section for conference attendance, panel participation, visits, or networking events.

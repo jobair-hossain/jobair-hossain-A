@@ -47,7 +47,7 @@ I welcome collaboration with **undergraduate and graduate students**, **academic
 <div class="activity-box" tabindex="0" aria-label="Recent activities, scrollable">
   <div class="activity-item">
     <span class="activity-year">2026</span>
-    <p><strong class="activity-title">UCA University Research Council Grant</strong> Awarded as Principal Investigator for &ldquo;Hybrid Quantum Machine Learning for Malware Classification: Benchmarking Performance and Robustness&rdquo; ($8,700). <a href="/award/">View grants&nbsp;&rarr;</a></p>
+    <p><strong class="activity-title">UCA University Research Council Grant</strong> Awarded as Principal Investigator for &ldquo;Hybrid Quantum Machine Learning for Malware Classification: Benchmarking Performance and Robustness&rdquo; ($8,700). <a href="{{ site.baseurl }}/award/">View grants&nbsp;&rarr;</a></p>
   </div>
   <div class="activity-item">
     <span class="activity-year">2026</span>
@@ -87,7 +87,7 @@ I welcome collaboration with **undergraduate and graduate students**, **academic
   </div>
   <div class="activity-item">
     <span class="activity-year">2026</span>
-    <p><strong class="activity-title">Two Papers and Doctoral Consortium at IEEE ICHI 2026</strong> Published two hybrid classical&ndash;quantum machine learning papers on tumor classification and presented dissertation research at the ICHI Doctoral Consortium. <a href="/publications/">View publications&nbsp;&rarr;</a></p>
+    <p><strong class="activity-title">Two Papers and Doctoral Consortium at IEEE ICHI 2026</strong> Published two hybrid classical&ndash;quantum machine learning papers on tumor classification and presented dissertation research at the ICHI Doctoral Consortium. <a href="{{ site.baseurl }}/publications/">View publications&nbsp;&rarr;</a></p>
   </div>
   <div class="activity-item">
     <span class="activity-year">2026</span>
@@ -95,7 +95,7 @@ I welcome collaboration with **undergraduate and graduate students**, **academic
   </div>
   <div class="activity-item">
     <span class="activity-year">2026</span>
-    <p><strong class="activity-title">Undergraduate Research at IEEE SSCET 2026</strong> Q-SHIELD undergraduate researchers presented <em>CursorVision</em> and <em>CodePulse</em> at IEEE SSCET 2026. <a href="/publications/">View publications&nbsp;&rarr;</a></p>
+    <p><strong class="activity-title">Undergraduate Research at IEEE SSCET 2026</strong> Q-SHIELD undergraduate researchers presented <em>CursorVision</em> and <em>CodePulse</em> at IEEE SSCET 2026. <a href="{{ site.baseurl }}/publications/">View publications&nbsp;&rarr;</a></p>
   </div>
   <div class="activity-item">
     <span class="activity-year">2026</span>
@@ -159,4 +159,4 @@ I welcome collaboration with **undergraduate and graduate students**, **academic
   </div>
 </div>
 
-<p class="activity-more">For funding and honors, see <a href="/award/">Grants &amp; Awards</a>; for service and talks, see <a href="/activities/">Professional Activities</a>.</p>
+<p class="activity-more">For funding and honors, see <a href="{{ site.baseurl }}/award/">Grants &amp; Awards</a>; for service and talks, see <a href="{{ site.baseurl }}/activities/">Professional Activities</a>.</p>
